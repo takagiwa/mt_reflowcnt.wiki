@@ -28,3 +28,4 @@ https://wiki.onakasuita.org/pukiwiki/?Arduino%2F%E3%83%94%E3%83%B3%E9%85%8D%E7%B
 
 https://docs.arduino.cc/learn/electronics/power-pins
 
+液晶の VDD-VO は 4.2～4.8V 程度。5V を供給するなら、VO は 0.2～0.8V で調整。最大 6mA なら 0.2V のとき 33Ω
