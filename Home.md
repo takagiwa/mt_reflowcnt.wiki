@@ -29,3 +29,18 @@ https://wiki.onakasuita.org/pukiwiki/?Arduino%2F%E3%83%94%E3%83%B3%E9%85%8D%E7%B
 https://docs.arduino.cc/learn/electronics/power-pins
 
 液晶の VDD-VO は 4.2～4.8V 程度。5V を供給するなら、VO は 0.2～0.8V で調整。最大 6mA なら 0.2V のとき 33Ω
+
+
+https://www.switch-science.com/catalog/1690/
+
+https://mag.switch-science.com/2013/10/15/toaster-controller/
+
+http://trac.switch-science.com/wiki/Solder_Toaster_Controller
+
+https://docs.arduino.cc/learn/
+
+https://docs.arduino.cc/learn/electronics/power-pins
+
+https://docs.arduino.cc/learn/microcontrollers/digital-pins
+
+http://www.musashinodenpa.com/arduino/ref/index.php?f=1&pos=931
